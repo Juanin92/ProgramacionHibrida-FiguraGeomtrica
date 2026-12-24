@@ -3,6 +3,8 @@ import { Component } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { IonCard, IonCardHeader, IonCardTitle, IonCardSubtitle, IonCardContent, IonImg, IonItem, IonInput, IonButton, IonText } from '@ionic/angular';
 
+import { TrianguloEscaleno } from '../model/trianguloEscaleno';
+
 @Component({
   selector: 'app-triangulo',
   templateUrl: './triangulo.component.html',
