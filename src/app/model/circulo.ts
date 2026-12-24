@@ -1,3 +1,5 @@
+import { FiguraGeometrica } from './figuraGeometrica';
+
 export class Circulo extends FiguraGeometrica{
     private radio: number;
 

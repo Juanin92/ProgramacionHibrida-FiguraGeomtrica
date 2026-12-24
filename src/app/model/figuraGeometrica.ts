@@ -1,4 +1,4 @@
-abstract class FiguraGeometrica {
+export abstract class FiguraGeometrica {
     private nombre: string;
 
     constructor(nombre: string){

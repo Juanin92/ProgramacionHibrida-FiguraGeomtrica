@@ -1,4 +1,6 @@
-class TrianguloEscaleno extends FiguraGeometrica{
+import { FiguraGeometrica } from "./figuraGeometrica";
+
+export class TrianguloEscaleno extends FiguraGeometrica{
     private ladoA: number;
     private ladoB: number;
     private ladoC: number;
