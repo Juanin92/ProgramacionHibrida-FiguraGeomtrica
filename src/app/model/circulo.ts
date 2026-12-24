@@ -1,4 +1,4 @@
-class Circulo extends FiguraGeometrica{
+export class Circulo extends FiguraGeometrica{
     private radio: number;
 
     constructor(radio: number){
